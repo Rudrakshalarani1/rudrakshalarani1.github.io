@@ -21,7 +21,7 @@
     .btn{display:inline-block;padding:12px 20px;border-radius:3px;background:var(--gold);color:#172a40;font-weight:bold;font-size:.9rem}.btn.outline{background:transparent;border:1px solid #ffffff80;color:white}
     section{padding:76px 0}.section-head{max-width:720px;margin-bottom:34px}.section-head .eyebrow{color:#9a7841}h2{font:clamp(2rem,4vw,3rem)/1.15 Georgia,serif;color:var(--navy);margin:8px 0 14px}h3{color:var(--navy);font-size:1.15rem;margin:0 0 8px}
     .lead{font-size:1.08rem;color:#4c5b6b}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);padding:25px;border-radius:5px;box-shadow:0 8px 25px #1d304508}.card p{margin:0;color:var(--muted);font-size:.95rem}.icon{font-size:1.5rem;color:#a17e45;margin-bottom:12px}
-    .about{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center}.portrait{min-height:390px;background:#e8e4dc;border:9px solid white;box-shadow:0 12px 30px #1b2c3b18;overflow:hidden}.portrait img{width:100%;height:100%;min-height:390px;object-fit:cover;display:block}.photo-card{padding:0;overflow:hidden}.photo-card img{width:100%;height:290px;object-fit:cover;display:block}.photo-card h3,.photo-card p{margin:15px 18px}.certificate-image{width:100%;max-width:950px;display:block;margin:0 auto;border:8px solid white;box-shadow:0 12px 30px #1b2c3b18;border-radius:4px}
+    .about{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center}.portrait{background:#e8e4dc;border:9px solid white;box-shadow:0 12px 30px #1b2c3b18;overflow:hidden}.portrait img{width:100%;height:auto;min-height:0;object-fit:contain;display:block}.photo-card{padding:0;overflow:hidden}.photo-card img{width:100%;height:auto;object-fit:contain;display:block}.photo-card h3,.photo-card p{margin:15px 18px}.certificate-image{width:100%;max-width:950px;height:auto;object-fit:contain;display:block;margin:0 auto;border:8px solid white;box-shadow:0 12px 30px #1b2c3b18;border-radius:4px}
     .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.stat{border-left:3px solid var(--gold);padding:8px 12px}.stat b{display:block;font:1.6rem Georgia,serif;color:var(--navy)}.stat span{font-size:.8rem;color:var(--muted)}
     .dark{background:var(--navy);color:white}.dark h2,.dark h3{color:white}.dark .section-head .eyebrow{color:var(--gold)}.dark .lead{color:#d8e0e9}.dark .card{background:#203c59;border-color:#ffffff18}.dark .card p{color:#d1dce7}
     .pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.pillar{padding:22px;border:1px solid #ffffff24;border-radius:4px}.pillar b{color:var(--gold);display:block;margin-bottom:5px}
@@ -29,7 +29,7 @@
     .contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}.contactbox{background:var(--navy);color:white;padding:30px;border-radius:5px}.contactbox p{color:#dce4ed}.contactbox a{color:var(--gold)}
     footer{background:#0e1e30;color:#cbd4de;padding:28px 0;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     .note{font-size:.82rem;color:var(--muted);margin-top:20px}.tag{display:inline-block;border:1px solid #d9c69f;color:#8a6b37;padding:4px 9px;margin:5px 5px 0 0;border-radius:30px;font-size:.76rem}
-    @media(max-width:800px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{padding:68px 0}.grid{grid-template-columns:1fr 1fr}.about,.contact{grid-template-columns:1fr}.portrait{min-height:260px}}
+    @media(max-width:800px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{padding:68px 0}.grid{grid-template-columns:1fr 1fr}.about,.contact{grid-template-columns:1fr}.portrait{min-height:0}}
     @media(max-width:540px){section{padding:55px 0}.grid,.pillars{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.brand{font-size:1rem}nav{font-size:.78rem}}
   </style>
 </head>
@@ -43,123 +43,91 @@
     </nav>
   </div>
 </header>
-
 <main>
-  <section class="hero" id="home">
-    <div class="wrap">
-      <div class="eyebrow">Education · Leadership · Innovation · Justice</div>
-      <h1>RUDRAKSHALA<br><em>RANI</em></h1>
-      <p>Educationalist and Principal committed to meaningful learning, strong academic leadership, equal opportunity and a more humane, future-ready education system.</p>
-      <div class="actions"><a class="btn" href="#about">Discover My Journey</a><a class="btn outline" href="#contact">Professional Enquiries</a></div>
+  <section class="hero" id="home"><div class="wrap">
+    <div class="eyebrow">Education · Leadership · Innovation · Justice</div>
+    <h1>RUDRAKSHALA<br><em>RANI</em></h1>
+    <p>Educationalist and Principal committed to meaningful learning, strong academic leadership, equal opportunity and a more humane, future-ready education system.</p>
+    <div class="actions"><a class="btn" href="#about">Discover My Journey</a><a class="btn outline" href="#contact">Professional Enquiries</a></div>
+  </div></section>
+  <section id="about"><div class="wrap about">
+    <div class="portrait"><img src="rani-principal-profile.jpg" alt="Rudrakshala Rani, Educationalist and Principal"></div>
+    <div><div class="eyebrow">About Me</div><h2>Leadership rooted in learning.</h2>
+      <p class="lead">I am Rudrakshala Rani, an education professional with 15 years of experience in the education field, including academic leadership and school administration.</p>
+      <p>My professional journey brings together classroom understanding, academic planning, teacher development, curriculum implementation and institutional leadership. I believe schools must do more than prepare students for examinations: they must help young people think clearly, act responsibly and participate confidently in society.</p>
+      <p>My qualifications include M.Sc. and B.Ed. My areas of professional interest include school improvement, curriculum development, teacher mentoring, educational technology and equitable learning opportunities.</p>
+      <div class="stats"><div class="stat"><b>15 Years</b><span>Education experience</span></div><div class="stat"><b>M.Sc.</b><span>Academic qualification</span></div><div class="stat"><b>B.Ed.</b><span>Teacher education</span></div></div>
     </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap about">
-      <div class="portrait"><img src="rani-principal-profile.jpg" alt="Rudrakshala Rani, Educationalist and Principal"></div>
-      <div>
-        <div class="eyebrow">About Me</div><h2>Leadership rooted in learning.</h2>
-        <p class="lead">I am Rudrakshala Rani, an education professional with 15 years of experience in the education field, including academic leadership and school administration.</p>
-        <p>My professional journey brings together classroom understanding, academic planning, teacher development, curriculum implementation and institutional leadership. I believe schools must do more than prepare students for examinations: they must help young people think clearly, act responsibly and participate confidently in society.</p>
-        <p>My qualifications include M.Sc. and B.Ed. My areas of professional interest include school improvement, curriculum development, teacher mentoring, educational technology and equitable learning opportunities.</p>
-        <div class="stats"><div class="stat"><b>15 Years</b><span>Education experience</span></div><div class="stat"><b>M.Sc.</b><span>Academic qualification</span></div><div class="stat"><b>B.Ed.</b><span>Teacher education</span></div></div>
-      </div>
+  </div></section>
+  <section class="dark" id="leadership"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Professional Journey</div><h2>Academic leadership with purpose.</h2><p class="lead">A school grows when its academic vision, teachers, systems and students move forward together.</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">01</div><h3>School Leadership</h3><p>Leading academic and administrative processes with attention to student learning, school culture and institutional goals.</p></article>
+      <article class="card"><div class="icon">02</div><h3>Curriculum & Academics</h3><p>Supporting curriculum planning, classroom practice, assessment and meaningful implementation of educational frameworks.</p></article>
+      <article class="card"><div class="icon">03</div><h3>Teacher Development</h3><p>Encouraging teacher mentoring, professional learning, reflective practice and collaborative school improvement.</p></article>
+      <article class="card"><div class="icon">04</div><h3>School Administration</h3><p>Coordinating school operations, academic monitoring, documentation, inspections and institutional planning.</p></article>
+      <article class="card"><div class="icon">05</div><h3>Science & Technology</h3><p>Connecting science learning, computers, digital platforms and emerging technologies to practical understanding.</p></article>
+      <article class="card"><div class="icon">06</div><h3>Student Development</h3><p>Promoting critical thinking, confidence, responsibility, creativity and opportunities for every learner.</p></article>
     </div>
-  </section>
-
-  <section class="dark" id="leadership">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Professional Journey</div><h2>Academic leadership with purpose.</h2><p class="lead">A school grows when its academic vision, teachers, systems and students move forward together.</p></div>
-      <div class="grid">
-        <article class="card"><div class="icon">01</div><h3>School Leadership</h3><p>Leading academic and administrative processes with attention to student learning, school culture and institutional goals.</p></article>
-        <article class="card"><div class="icon">02</div><h3>Curriculum & Academics</h3><p>Supporting curriculum planning, classroom practice, assessment and meaningful implementation of educational frameworks.</p></article>
-        <article class="card"><div class="icon">03</div><h3>Teacher Development</h3><p>Encouraging teacher mentoring, professional learning, reflective practice and collaborative school improvement.</p></article>
-        <article class="card"><div class="icon">04</div><h3>School Administration</h3><p>Coordinating school operations, academic monitoring, documentation, inspections and institutional planning.</p></article>
-        <article class="card"><div class="icon">05</div><h3>Science & Technology</h3><p>Connecting science learning, computers, digital platforms and emerging technologies to practical understanding.</p></article>
-        <article class="card"><div class="icon">06</div><h3>Student Development</h3><p>Promoting critical thinking, confidence, responsibility, creativity and opportunities for every learner.</p></article>
-      </div>
+  </div></section>
+  <section id="vision"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Educational Vision</div><h2>Education should develop people, not just produce results.</h2><p class="lead">My vision is an education system that values understanding, opportunity, character and the ability to contribute to society.</p></div>
+    <div class="pillars">
+      <div class="pillar"><b>01 · Learning with understanding</b>Move beyond memorisation towards concepts, curiosity, application and critical thinking.</div>
+      <div class="pillar"><b>02 · Equal opportunity</b>Build learning environments where every child has a fair chance to grow and succeed.</div>
+      <div class="pillar"><b>03 · Teachers as change-makers</b>Recognise, support and empower teachers as the foundation of educational quality.</div>
+      <div class="pillar"><b>04 · Future-ready education</b>Use technology and AI thoughtfully while keeping human values at the centre.</div>
     </div>
-  </section>
-
-  <section id="vision">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Educational Vision</div><h2>Education should develop people, not just produce results.</h2><p class="lead">My vision is an education system that values understanding, opportunity, character and the ability to contribute to society.</p></div>
-      <div class="pillars">
-        <div class="pillar"><b>01 · Learning with understanding</b>Move beyond memorisation towards concepts, curiosity, application and critical thinking.</div>
-        <div class="pillar"><b>02 · Equal opportunity</b>Build learning environments where every child has a fair chance to grow and succeed.</div>
-        <div class="pillar"><b>03 · Teachers as change-makers</b>Recognise, support and empower teachers as the foundation of educational quality.</div>
-        <div class="pillar"><b>04 · Future-ready education</b>Use technology and AI thoughtfully while keeping human values at the centre.</div>
-      </div>
+  </div></section>
+  <section class="dark" id="projects"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Projects & Research</div><h2>Ideas that can lead to meaningful change.</h2><p class="lead">A space for educational initiatives, research interests and projects focused on fairness, innovation and public benefit.</p></div>
+    <div class="grid">
+      <article class="card"><h3>AI for Fair Opportunities</h3><p>Exploring how responsible AI systems could support transparency and fair access in education and development initiatives.</p><span class="tag">AI</span><span class="tag">Equal opportunity</span></article>
+      <article class="card"><h3>Educational Innovation</h3><p>Developing ideas around student-centred learning, competency-based education, digital tools and improved evaluation.</p><span class="tag">Innovation</span><span class="tag">Learning</span></article>
+      <article class="card"><h3>Education Policy & Practice</h3><p>Connecting educational frameworks and policy discussions with the realities of schools, teachers and learners.</p><span class="tag">NEP 2020</span><span class="tag">School improvement</span></article>
     </div>
-  </section>
-
-  <section class="dark" id="projects">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Projects & Research</div><h2>Ideas that can lead to meaningful change.</h2><p class="lead">A space for educational initiatives, research interests and projects focused on fairness, innovation and public benefit.</p></div>
-      <div class="grid">
-        <article class="card"><h3>AI for Fair Opportunities</h3><p>Exploring how responsible AI systems could support transparency and fair access in education and development initiatives.</p><span class="tag">AI</span><span class="tag">Equal opportunity</span></article>
-        <article class="card"><h3>Educational Innovation</h3><p>Developing ideas around student-centred learning, competency-based education, digital tools and improved evaluation.</p><span class="tag">Innovation</span><span class="tag">Learning</span></article>
-        <article class="card"><h3>Education Policy & Practice</h3><p>Connecting educational frameworks and policy discussions with the realities of schools, teachers and learners.</p><span class="tag">NEP 2020</span><span class="tag">School improvement</span></article>
-      </div>
-      <p class="note" style="color:#c2cedb">Project descriptions are introductory summaries. Detailed reports, outcomes and publications can be added after they are finalised.</p>
+    <p class="note" style="color:#c2cedb">Project descriptions are introductory summaries. Detailed reports, outcomes and publications can be added after they are finalised.</p>
+  </div></section>
+  <section id="certifications" style="background:#eeece6"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Professional Learning</div><h2>Certificates & Professional Development.</h2><p class="lead">A collection of professional development and learning achievements.</p></div>
+    <img class="certificate-image" src="certificates-overview.jpg" alt="Professional certificates collage">
+  </div></section>
+  <section id="law"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Law, Rights & Social Justice</div><h2>Where education meets justice.</h2></div>
+    <p class="lead">I am interested in the relationship between law, education and social development. Understanding legal principles can strengthen conversations about educational rights, equal opportunity, institutional responsibility and the protection of students' interests.</p>
+    <div class="grid" style="margin-top:28px">
+      <article class="card"><h3>Right to Education</h3><p>Promoting awareness of access, inclusion and the responsibilities that support children's education.</p></article>
+      <article class="card"><h3>Education & Equality</h3><p>Exploring how law and public policy can help address barriers and widen meaningful opportunities.</p></article>
+      <article class="card"><h3>Responsible Institutions</h3><p>Encouraging transparent, accountable and student-centred practices in educational institutions.</p></article>
     </div>
-  </section>
-
-  <section id="certifications" style="background:#eeece6">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Professional Learning</div><h2>Certificates & Professional Development.</h2><p class="lead">A collection of professional development and learning achievements.</p></div>
-      <img class="certificate-image" src="certificates-overview.jpg" alt="Professional certificates collage">
+    <p class="note">This section presents areas of interest and is not legal advice or a claim of legal practice.</p>
+  </div></section>
+  <section id="gallery"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Gallery</div><h2>Leadership, learning and journey.</h2><p class="lead">Selected moments from my professional and educational journey.</p></div>
+    <div class="grid">
+      <article class="card photo-card"><img src="rani-principal-office.jpg" alt="Rudrakshala Rani in the Principal office"><h3>Principal Office</h3><p>School leadership and administration.</p></article>
+      <article class="card photo-card"><img src="rani-constitution-law.jpg" alt="Rudrakshala Rani holding the Constitution of India"><h3>Law & Constitution</h3><p>Education, rights and social justice.</p></article>
+      <article class="card photo-card"><img src="1000801766.jpg" alt="Professional journey photograph"><h3>Professional Journey</h3><p>Learning, leadership and growth.</p></article>
+      <article class="card photo-card"><img src="1000801776.jpg" alt="Professional journey photograph"><h3>Academic Activities</h3><p>School and academic experiences.</p></article>
+      <article class="card photo-card"><img src="1000801777.jpg" alt="Professional journey photograph"><h3>School Memories</h3><p>Moments from the professional journey.</p></article>
+      <article class="card photo-card"><img src="1000801782.jpg" alt="Professional journey photograph"><h3>Learning Moments</h3><p>Experiences and achievements.</p></article>
+      <article class="card photo-card"><img src="1000801786.jpg" alt="Professional journey photograph"><h3>Professional Growth</h3><p>Continuing to learn and contribute.</p></article>
+      <article class="card photo-card"><img src="1000801791.jpg" alt="Professional journey photograph"><h3>Education Community</h3><p>People and experiences in education.</p></article>
+      <article class="card photo-card"><img src="1000801794.jpg" alt="Professional journey photograph"><h3>School Activities</h3><p>Snapshots from school life.</p></article>
+      <article class="card photo-card"><img src="1000801795.jpg" alt="Professional journey photograph"><h3>Memorable Moments</h3><p>Highlights from the journey.</p></article>
+      <article class="card photo-card"><img src="1000801802.jpg" alt="Professional journey photograph"><h3>Education Journey</h3><p>Commitment to meaningful learning.</p></article>
+      <article class="card photo-card"><img src="IMG_20241115_212833.jpg" alt="Professional journey photograph"><h3>Personal Reflection</h3><p>Continuing the journey with purpose.</p></article>
     </div>
-  </section>
-
-  <section id="law">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Law, Rights & Social Justice</div><h2>Where education meets justice.</h2></div>
-      <p class="lead">I am interested in the relationship between law, education and social development. Understanding legal principles can strengthen conversations about educational rights, equal opportunity, institutional responsibility and the protection of students' interests.</p>
-      <div class="grid" style="margin-top:28px">
-        <article class="card"><h3>Right to Education</h3><p>Promoting awareness of access, inclusion and the responsibilities that support children's education.</p></article>
-        <article class="card"><h3>Education & Equality</h3><p>Exploring how law and public policy can help address barriers and widen meaningful opportunities.</p></article>
-        <article class="card"><h3>Responsible Institutions</h3><p>Encouraging transparent, accountable and student-centred practices in educational institutions.</p></article>
-      </div>
-      <p class="note">This section presents areas of interest and is not legal advice or a claim of legal practice.</p>
-    </div>
-  </section>
-
-  <section id="gallery">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Gallery</div><h2>Leadership, learning and journey.</h2><p class="lead">Selected moments from my professional and educational journey.</p></div>
-      <div class="grid">
-        <article class="card photo-card"><img src="rani-principal-office.jpg" alt="Rudrakshala Rani in the Principal office"><h3>Principal Office</h3><p>School leadership and administration.</p></article>
-        <article class="card photo-card"><img src="rani-constitution-law.jpg" alt="Rudrakshala Rani holding the Constitution of India"><h3>Law & Constitution</h3><p>Education, rights and social justice.</p></article>
-        <article class="card photo-card"><img src="1000801766.jpg" alt="Professional journey photograph"><h3>Professional Journey</h3><p>Learning, leadership and growth.</p></article>
-        <article class="card photo-card"><img src="1000801768.jpg" alt="Professional journey photograph"><h3>Education & Leadership</h3><p>Memories from the education field.</p></article>
-        <article class="card photo-card"><img src="1000801776.jpg" alt="Professional journey photograph"><h3>Academic Activities</h3><p>School and academic experiences.</p></article>
-        <article class="card photo-card"><img src="1000801777.jpg" alt="Professional journey photograph"><h3>School Memories</h3><p>Moments from the professional journey.</p></article>
-        <article class="card photo-card"><img src="1000801782.jpg" alt="Professional journey photograph"><h3>Learning Moments</h3><p>Experiences and achievements.</p></article>
-        <article class="card photo-card"><img src="1000801786.jpg" alt="Professional journey photograph"><h3>Professional Growth</h3><p>Continuing to learn and contribute.</p></article>
-        <article class="card photo-card"><img src="1000801791.jpg" alt="Professional journey photograph"><h3>Education Community</h3><p>People and experiences in education.</p></article>
-        <article class="card photo-card"><img src="1000801794.jpg" alt="Professional journey photograph"><h3>School Activities</h3><p>Snapshots from school life.</p></article>
-        <article class="card photo-card"><img src="1000801795.jpg" alt="Professional journey photograph"><h3>Memorable Moments</h3><p>Highlights from the journey.</p></article>
-        <article class="card photo-card"><img src="1000801802.jpg" alt="Professional journey photograph"><h3>Education Journey</h3><p>Commitment to meaningful learning.</p></article>
-        <article class="card photo-card"><img src="IMG_20241115_212833.jpg" alt="Professional journey photograph"><h3>Personal Reflection</h3><p>Continuing the journey with purpose.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="articles" style="background:#eeece6">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Articles & Reflections</div><h2>Thoughts on learning and leadership.</h2><p class="lead">A growing collection of reflections, educational discussions, presentations and videos.</p></div>
-      <div class="quote">“A teacher’s duty is to inspire learning; a Principal’s duty is to lead learning.”</div>
-      <p class="note">New articles, videos, speeches and downloadable resources can be published here as they become available.</p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap contact">
-      <div><div class="eyebrow">Get in Touch</div><h2>Let's connect for meaningful work.</h2><p class="lead">For professional opportunities, educational collaborations, speaking invitations, project discussions or other enquiries, please get in touch.</p></div>
-      <div class="contactbox"><h3>Professional Contact</h3><p>Email: <a href="mailto:rudrakshalarani@gmail.com">rudrakshalarani@gmail.com</a></p><p>Location: Hyderabad, Telangana, India</p></div>
-    </div>
-  </section>
+  </div></section>
+  <section id="articles" style="background:#eeece6"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Articles & Reflections</div><h2>Thoughts on learning and leadership.</h2><p class="lead">A growing collection of reflections, educational discussions, presentations and videos.</p></div>
+    <div class="quote">“A teacher’s duty is to inspire learning; a Principal’s duty is to lead learning.”</div>
+    <p class="note">New articles, videos, speeches and downloadable resources can be published here as they become available.</p>
+  </div></section>
+  <section id="contact"><div class="wrap contact">
+    <div><div class="eyebrow">Get in Touch</div><h2>Let's connect for meaningful work.</h2><p class="lead">For professional opportunities, educational collaborations, speaking invitations, project discussions or other enquiries, please get in touch.</p></div>
+    <div class="contactbox"><h3>Professional Contact</h3><p>Email: <a href="mailto:rudrakshalarani@gmail.com">rudrakshalarani@gmail.com</a></p><p>Location: Hyderabad, Telangana, India</p></div>
+  </div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> Rudrakshala Rani. All rights reserved.</span><span>Educationalist · Principal · Education & Social Transformation</span></div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
